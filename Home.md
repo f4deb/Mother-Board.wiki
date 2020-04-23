@@ -30,11 +30,10 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 
      - Servomoteurs
 
-/----------------
-/*****************
-*  1  - 2  - 3  *    
-- ------------- -
------------------
+|---------------|
+|  1  - 2  - 3  |    
+|               |
+|---------------|
 1 -> GND
 2 -> +5V
 3 -> Signal
