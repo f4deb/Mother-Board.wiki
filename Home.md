@@ -27,8 +27,17 @@ N° | Definition |
 1 | GND |
 2 | TX |
 3 | +5V |
-4 | RXeee |
+4 | RX |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
+
+N° | Definition |
+------------- | --------------|
+1 | GND |
+2 | TX |
+3 | +3.3V |
+4 | RX |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
+
 
 ###      * I2C
 
@@ -39,6 +48,14 @@ N° | Definition |
 3 | SCL |
 4 | SDA |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
+
+N° | Definition |
+------------- | --------------|
+1 | GND |
+2 | +3.3V|
+3 | SCL |
+4 | SDA|
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
 
 
 ###      * SPI
@@ -65,6 +82,14 @@ N° | Definition |
 2 | +5V |
 3 | Signal |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-3-V.png)|
+
+
+N° | Definition |
+------------- | --------------|
+1 | GND |
+2 | +3.3V |
+3 | Signal |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-3-V.png)|
 
 
 
