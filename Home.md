@@ -22,22 +22,13 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 
 ###      * UART
 
-N° | Definition |
-------------- | --------------|
-1 | GND |
-2 | TX |
-3 | +5V |
-4 | RX |
- |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
-
-N° | Definition |
-------------- | --------------|
-1 | GND |
-2 | TX |
-3 | +3.3V |
-4 | RX |
- |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
-
+N° | Definition | |N° | Definition |
+------------- | --------------| - |------------- | --------------|
+1 | GND | |1 | GND |
+2 | TX | |2 | TX |
+3 | +5V | |3 | +3.3V |
+4 | RX | |4 | RX |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)| | |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
 
 ###      * I2C
 
