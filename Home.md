@@ -1,5 +1,3 @@
-
-***
 MOTHER_BOARD
 
 #1 Présentation
@@ -32,13 +30,8 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 
      - Servomoteurs
 
-
-*** 456456
-
-
-
------------------
-*****************
+/----------------
+/*****************
 *  1  - 2  - 3  *    
 - ------------- -
 -----------------
