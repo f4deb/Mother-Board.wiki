@@ -20,18 +20,18 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
                             
 - Définition des Bus de transfert
 
-     -- UART
+     - UART
 
-     -- I2C
+     - I2C
 
-     -- SPI
+     - SPI
 
 - Définition des ports Entrèes/Sorties
 
-     -- Servomoteurs
+     - Servomoteurs
 
-     -- IO
+     - IO
 
-     --Codeurs
+     -Codeurs
 
 
