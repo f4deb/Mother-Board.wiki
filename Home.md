@@ -2,15 +2,15 @@ MOTHER_BOARD
 
 # 1 Présentation
 
-La carte Mother_Board a pour but d'aller vers une simplification de la connectique des cartes précédente. Nous en profiterons pour évoluer vers deux gammes de micro-controleurs de chez Microchip. Le premier sera orienter contrôle des moteurs avec un PIC32-MK. Les autres seront des PIC32-MZ.
+La carte Mother_Board a pour but d'aller vers une simplification de la connectique des cartes précédentes. Nous en profiterons pour évoluer vers deux gammes de micro-controleurs de chez Microchip. Le premier sera orienter contrôle des moteurs avec un PIC32-MK. Les autres seront des PIC32-MZ.
 
 
 # 2 Cahier des charges
 
 ## - Mécanique de la carte : 
 
-  La cartes aura une forme rectangulaire ayant pour dimension : 20cm x 25cm.
-  Les trous de fixation seront des trous métallisés isolé avec un perçage de 9mm et un trou de 5mm.
+  La carte aura une forme rectangulaire ayant pour dimension : 20cm x 25cm.
+  Les trous de fixation seront des trous métallisés isolé avec un perçage de 5mm et un contour de 9mm.
 
 ## - Définition de la connectique
 
@@ -41,22 +41,13 @@ N° | Definition |
 
 ###      * I2C
 
-N° | Definition |
-------------- | --------------|
-1 | GND |
-2 | +5V |
-3 | SCL |
-4 | SDA |
- |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
-
-N° | Definition |
-------------- | --------------|
-1 | GND |
-2 | +3.3V|
-3 | SCL |
-4 | SDA|
- |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
-
+N° | Definition | |N° | Definition |
+------------- | --------------| - |------------- | --------------|
+1 | GND | |1 | GND |
+2 | +5V | |2 | +3.3V|
+3 | SCL | |3 | SCL |
+4 | SDA | |4 | SDA|
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)| | |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-4-V.png)|
 
 ###      * SPI
 
@@ -83,20 +74,14 @@ N° | Definition |
 3 | Signal |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-3-V.png)|
 
-
-N° | Definition |
-------------- | --------------|
-1 | GND |
-2 | +3.3V |
-3 | Signal |
- |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-3-V.png)|
-
-
-
-
-
-
 ###      * IO
+
+N° | Definition |                | N° | Definition |
+------------- | -------------- |-------------| ------------- | --------------|
+1 | GND | |1 | GND |
+2 | +5V | |2 | +3.3V |
+3 | Signal | |3 | Signal |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-3-V.png)| | |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/JST-PH2-3-V.png)|
 
 ###      * Codeurs
 
