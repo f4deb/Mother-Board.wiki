@@ -7,7 +7,31 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 
 #2 Cahier des charges
 
-- Mécanic de la carte : 
+- Mécanique de la carte : 
 
   La cartes aura une forme rectangulaire ayant pour dimension : 20cm x 25cm.
-  Les trous de fixation seront des trous métalisés isolé avec un percage de 9mm et un trou de 5mm.
+  Les trous de fixation seront des trous métallisés isolé avec un perçage de 9mm et un trou de 5mm.
+
+- Définition de la connectique
+
+  Nous utiliserons les connecteurs - kk-254 pour des tensions de travail de 5V
+                                   - JST PH2.0 pour des tensions de travail de 3.3V
+                                   - Weidmuller SL 3.5 pour les sorties moteurs
+                            
+- Définition des Bus de transfert
+
+     -- UART
+
+     -- I2C
+
+     -- SPI
+
+- Définition des ports Entrèes/Sorties
+
+     -- Servomoteurs
+
+     -- IO
+
+     --Codeurs
+
+
