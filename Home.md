@@ -29,12 +29,14 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 - Définition des ports Entrèes/Sorties
 
      - Servomoteurs
-![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-3-V.png)
+
+|-----|-----|
+| ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-3-V.png) |
 
 * 1 -> GND
 * 2 -> +5V
 * 3 -> Signal
-
+|
 
      - IO
 
