@@ -30,8 +30,10 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 
      - Servomoteurs
 
+
+
      - IO
 
-     -Codeurs
+     - Codeurs
 
 
