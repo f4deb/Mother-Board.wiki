@@ -76,4 +76,12 @@ N° | Definition |                | N° | Definition |
 
 ###      * Codeurs
 
+N° | Definition |
+------------- | --------------|
+1 | GND |
+2 | +12V |
+3 | I |
+4 | B |
+5 | A |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-5-V.png)|
 
