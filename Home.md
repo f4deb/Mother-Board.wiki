@@ -29,7 +29,13 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 - Définition des ports Entrèes/Sorties
 
      - Servomoteurs
-
+-----------------
+-  1  - 2  - 3  -    
+- ------------- -
+-----------------
+1 -> GND
+2 -> +5V
+3 -> Signal
 
 
      - IO
