@@ -25,9 +25,9 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 N° | Definition |
 ------------- | --------------|
 1 | GND |
-2 |  |
+2 | TX |
 3 | +5V |
-4 |  |
+4 | RXeee |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
 
 ###      * I2C
@@ -36,12 +36,23 @@ N° | Definition |
 ------------- | --------------|
 1 | GND |
 2 | +5V |
-3 |  |
-4 |  |
+3 | SCL |
+4 | SDA |
  |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-4-V.png)|
 
 
 ###      * SPI
+
+N° | Definition |
+------------- | --------------|
+1 | GND |
+2 | +5V |
+3 | SCLK |
+4 | MISO |
+5 | MOSI |
+6 | SS |
+ |  ![](https://github.com/f4deb/cen-electronic-schema/blob/master/img/KK-6-V.png)|
+
 
 ## - Définition des ports Entrèes/Sorties
 
