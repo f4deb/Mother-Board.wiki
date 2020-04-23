@@ -1,3 +1,5 @@
+
+***
 MOTHER_BOARD
 
 #1 Présentation
@@ -29,6 +31,12 @@ La carte Mother_Board a pour but d'aller vers une simplification de la connectiq
 - Définition des ports Entrèes/Sorties
 
      - Servomoteurs
+
+
+*** 456456
+
+
+
 -----------------
 *****************
 *  1  - 2  - 3  *    
